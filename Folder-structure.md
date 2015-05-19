@@ -11,7 +11,8 @@
     ├── app
     │   ├── mu-plugins
     │   ├── plugins
-    │   └── themes
+    │   ├── themes
+    │   └── uploads
     ├── wp-config.php
     ├── index.php
     └── wp
